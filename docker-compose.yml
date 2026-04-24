@@ -1,0 +1,9 @@
+
+version: '3'
+services:
+  kafka:
+    image: bitnami/kafka
+  redis:
+    image: redis
+  mysql:
+    image: mysql:8
